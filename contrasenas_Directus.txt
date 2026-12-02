@@ -1,0 +1,14 @@
+Orlando Perez Ramirez
+admin@gmail.com
+30042005
+
+
+
+
+
+cd D:\desarrollo_aplicaciones_moviles\docker_moviles-main
+docker compose up -d db api  
+docker compose up -d db api    ENCENDER 
+docker compose down 	       APAGAR
+
+
